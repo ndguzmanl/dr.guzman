@@ -11,7 +11,7 @@
 
 ## Sobre Nicolás Guzmán Lagos
 - Perfil completo: https://ndguzmanl.github.io/dr.guzman/nicolas-guzman-lagos.html
-- Cirujano dentista e Ingeniero en Ejecución y Administración de Empresas (Universidad del Desarrollo). Magíster en Gestión de Salud en curso (UDD).
+- Cirujano dentista e Ingeniero en Ejecución y Administración de Empresas (Universidad del Desarrollo). Magíster en Gestión y Dirección en Salud en curso (UDD).
 - CEO de Arkia (2025 – hoy): capa de interoperabilidad con inteligencia artificial que conecta sistemas de salud para que la información del paciente viaje entre instituciones.
 - Director de Proyectos de Innovación, Interoperabilidad y Área Comercial de HL7 Chile (2026 – hoy). Líder del FHIR Connectathon HL7 Chile 2027.
 - Charlas: Summit JIS, Hospital Italiano de Buenos Aires (2025); Exposalud 2026; Expo APS 2026.
